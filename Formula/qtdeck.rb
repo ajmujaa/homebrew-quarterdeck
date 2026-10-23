@@ -1,10 +1,10 @@
-# Homebrew formula for Quarterdeck. A tap keeps only this file.
+# Homebrew formula for Quarterdeck 0.1.1 (the version comes from the URL). A tap keeps only this file.
 # The three @...@ words are filled in by bin/release.py from a real tarball; nothing here is published until the owner does it (packaging/README.md).
 class Qtdeck < Formula
   desc "Local dashboard and crew of agents for your software projects"
   homepage "https://github.com/ajmujaa/quarterdeck"
-  url "https://github.com/ajmujaa/quarterdeck/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "26f563bb586ddb6d84f40a6cc739455a0ad2440144e5876be4949c9851cc8760"
+  url "https://github.com/ajmujaa/quarterdeck/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "7e7b320109106782360e7e3ba9c7a8c9be5879e0f61edbe86623fdb50ce1fc88"
   license "Apache-2.0"
 
   depends_on "gh"
